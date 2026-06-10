@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen de Personas</title>
+</head>
+<body>
+
+    <h2>Cantidad de personas por tipo de documento</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Tipo de Documento</th>
+                <th>Cantidad</th>
+            </tr>
+        </thead>
+        <tbody id="tablaCantidad">
+            <!-- logic:iterate id="item" name="listaCantidad" -->
+            <tr>
+                <td><!-- bean:write name="item" property="tipoDocumento" --></td>
+                <td><!-- bean:write name="item" property="cantidad" --></td>
+            </tr>
+            <!-- /logic:iterate -->
+        </tbody>
+    </table>
+
+    <h2>Salario promedio por estado civil y tipo de documento</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Estado Civil</th>
+                <th>Tipo de Documento</th>
+                <th>Salario Promedio</th>
+            </tr>
+        </thead>
+        <tbody id="tablaPromedio">
+            <!-- logic:iterate id="item" name="listaPromedio" -->
+            <tr>
+                <td><!-- bean:write name="item" property="estado" --></td>
+                <td><!-- bean:write name="item" property="tipoDocumento" --></td>
+                <td><!-- bean:write name="item" property="salarioPromedio" --></td>
+            </tr>
+            <!-- /logic:iterate -->
+        </tbody>
+    </table>
+
+</body>
+</html>
